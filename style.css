@@ -50,26 +50,25 @@ header .slide:nth-child(4) .fg{animation:pan 7s ease-in-out infinite alternate}}
 #about .shade{background:linear-gradient(90deg,#0b1f4de0 30%,#0b1f4d99 55%,#1d4ed826)}
 @media(max-width:800px){#about{padding-top:110px}#about .shade{background:#0b1f4da6}
 #about .slide:nth-child(4) .fg{animation:pan 7s ease-in-out infinite alternate}}
-/* warm brown page with snow */
-html{background:#dcc6ae}body{background:transparent}.grey{background:#8a5a3414}
-.snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 /* donate: navy, gold rays and dust */
 #donate{position:relative;overflow:hidden;isolation:isolate;min-height:70vh;background:radial-gradient(ellipse at 50% 0,#d9a84166,transparent 60%),linear-gradient(#0a1438,#050b24)}
 #donate h2{color:#f6d98b}#donate .btn{background:linear-gradient(#f8dc8c,#d9a232);border-color:#f8dc8c;color:#0a1438;margin-top:20px}
 .rays,.dust{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .rays{inset:0 -20%;width:140%;transform-origin:50% 0;background:repeating-conic-gradient(from 90deg at 50% -10%,transparent 0 7deg,#ffd97a2e 10deg,transparent 13deg 19deg);-webkit-mask:linear-gradient(#000,transparent 85%);mask:linear-gradient(#000,transparent 85%);animation:rays 14s ease-in-out infinite alternate}
 @keyframes rays{from{transform:rotate(-4deg);opacity:.5}to{transform:rotate(4deg);opacity:1}}
-/* festive roses round the logos */
-.brand,.wreath{position:relative}.brand{width:84px;height:84px;padding:12px;margin:8px}
-.wreath{display:inline-block;width:112px;height:112px;margin:14px}.wreath img{width:100%;height:100%;padding:16px;object-fit:contain}
-.brand::after,.wreath::after{content:'';position:absolute;inset:-12px;background:url(assets/images/wreath.png) center/contain no-repeat;pointer-events:none}
-/* snow on every section */
-.snow{z-index:8}
-/* see-through brown over hero and About photos */
+/* smaller globe beside its heading, navy, brown and gold */
+#globe{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;text-align:left;padding-top:110px;background:linear-gradient(120deg,#0a1438 40%,#14306e)}
+#globe h2{color:#f6d98b}#earth{width:100%;max-width:440px;height:auto;aspect-ratio:1;justify-self:end}
+@media(max-width:800px){header .shade{background:linear-gradient(#0b1f4d26 30%,#0b1f4dd9)}#about .shade{background:#0b1f4da6}
+#globe{grid-template-columns:1fr;text-align:center}#earth{max-width:320px;justify-self:center}}
+.footer-logo,.wreath{display:inline-block}.wreath img{width:100px}
+/* chocolate brown buttons */
+.btn{background:#5c3317;border-color:#5c3317}.btn:hover{box-shadow:0 12px 24px #5c331766}.btn.alt{background:#fff;border-color:#fff}
+.brand{padding:11px}
+/* warm brown backgrounds */
+html{background:#dcc6ae}body{background:transparent}.grey{background:#8a5a3414}
 header .shade{background:linear-gradient(90deg,#3d2314e6,#7a4d2b80 55%,#8a5a3440)}
 #about .shade{background:linear-gradient(90deg,#3d2314e0 30%,#6b42249c 55%,#8a5a3440)}
-/* smaller globe beside its heading, navy, brown and gold */
-#globe{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;text-align:left;padding-top:110px;background:linear-gradient(120deg,#0a1438 40%,#3d2314)}
-#globe h2{color:#f6d98b}#earth{width:100%;max-width:440px;height:auto;aspect-ratio:1;justify-self:end}
-@media(max-width:800px){header .shade{background:linear-gradient(#5a371f40 30%,#3d2314e6)}#about .shade{background:#4a2c18b3}
-#globe{grid-template-columns:1fr;text-align:center}#earth{max-width:320px;justify-self:center}}
+#globe{background:linear-gradient(120deg,#0a1438 40%,#3d2314)}
+@media(max-width:800px){header .shade{background:linear-gradient(#5a371f40 30%,#3d2314e6)}#about .shade{background:#4a2c18b3}}
+header .btn:not(.alt),#about .btn{border-color:#ecd9c2}

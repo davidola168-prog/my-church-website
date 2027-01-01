@@ -1,4 +1,4 @@
-// realistic snow over the whole page, gold dust in the Donate section
+// gold dust in the Donate section
 (()=>{const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const sprite=draw=>{const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d');g.translate(32,32);draw(g);return c};
 const soft=rgb=>sprite(g=>{const r=g.createRadialGradient(0,0,0,0,0,30);r.addColorStop(0,`rgba(${rgb},1)`);r.addColorStop(.4,`rgba(${rgb},.75)`);r.addColorStop(1,`rgba(${rgb},0)`);g.fillStyle=r;g.fillRect(-32,-32,64,64)});
@@ -16,6 +16,5 @@ function field(host,n,cls,speed){const c=document.createElement('canvas');c.clas
    if(d.c){x.rotate(t*d.s+d.p);x.scale(1,.6+.4*Math.abs(Math.cos(t/1400+d.p)))}
    x.drawImage(d.c?crystal:snow?flake:gold,-S/2,-S/2,S,S);x.restore()}}
   if(!calm)requestAnimationFrame(draw)})()}
-field(document.body,innerWidth<800?80:170,'snow',.0011);
 field(document.getElementById('donate'),60,'dust',-.0004);
 })();
